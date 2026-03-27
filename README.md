@@ -93,10 +93,10 @@ nc localhost 6379
 ## Example Session
 
 ```
-> SET name Rahul
+> SET name Rohith
 OK
 > GET name
-Rahul
+Rohith
 > SET temp hello EX 5
 OK
 > GET temp
